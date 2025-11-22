@@ -1,0 +1,19 @@
+{
+  "errors": [
+    {
+      "code": "ERR001",
+      "message": "Invalid input provided.",
+      "severity": "high"
+    },
+    {
+      "code": "ERR002",
+      "message": "Resource not found.",
+      "severity": "medium"
+    },
+    {
+      "code": "ERR003",
+      "message": "Operation timed out.",
+      "severity": "low"
+    }
+  ]
+}

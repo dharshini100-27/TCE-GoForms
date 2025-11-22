@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "TCE-GoForms",
+    "slug": "TCE-GoForms",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/LOGO.jpeg",
+    "scheme": "tcegoforms",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/LOGO.jpeg",
+        "backgroundImage": "./assets/LOGO.jpeg",
+        "monochromeImage": "./assets/LOGO.jpeg"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/LOGO.jpeg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/LOGO.jpeg",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
